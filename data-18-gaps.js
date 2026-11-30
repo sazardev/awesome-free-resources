@@ -50,6 +50,7 @@ const BOOKMARKS_18 = [
   { c: "Mathematics", t: "Mathematica Stack Exchange (free)", u: "https://mathematica.stackexchange.com/", d: "Free Q&A for CAS systems. Very helpful for Mathematica/SymPy.", g: ["math", "community", "free"] },
   { c: "Mathematics", t: "Fedor Petrov's blog", u: "https://fedorpetrov.com/", d: "Free blog on combinatorics, algorithms and open problems. Very strong.", g: ["math", "algorithms", "blog", "must-read"] },
   { c: "Mathematics", t: "Wolfram Demonstrations Project", u: "https://demonstrations.wolfram.com/", d: "Free interactive maths visualisations. Brilliant for intuition.", g: ["math", "visualization", "free", "must-try"] },
+  { c: "Mathematics", t: "TheoremOS Practice", u: "https://app.theoremos.top/practice.html?lang=en", d: "Free browser exercise that shows why Lean 4 rejects a proof attempt about adding zero and how a lemma repairs it. Uses saved proof checks and works without an account.", g: ["math", "formal", "learning", "free"] },
 
   // ================================================================ Data Engineering
   { c: "Data Engineering", t: "dbt documentation (free)", u: "https://docs.getdbt.com/", d: "The free official dbt docs. The standard for data transformation.", g: ["data", "docs", "free", "must-use"] },
