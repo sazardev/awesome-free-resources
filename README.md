@@ -1,6 +1,6 @@
 # Awesome Free Resources
 
-A curated, **link-verified** collection of **3,586 free and open-source resources** for
+A curated, **link-verified** collection of **3,587 free and open-source resources** for
 developers, scientists, engineers, students and self-learners.
 
 Everything here is free to read, free to use, and — in the vast majority of cases —
@@ -44,7 +44,7 @@ Most "awesome" lists are unverified. This one is not:
 - **Every URL was checked over HTTP** with retries. Broken links were either repaired
   (often to a moved page) or removed outright.
 - **Duplicates were removed** programmatically by title *and* URL.
-- The result: **3,586 links across 109 categories, from 1,730 distinct domains.**
+- The result: **3,587 links across 109 categories, from 1,731 distinct domains.**
 
 That work is reproducible and re-runnable — see [How it stays up to date](#how-it-stays-up-to-date).
 
@@ -157,9 +157,9 @@ Three things make that trustworthy rather than aspirational:
 | Physiotherapy | 19 |
 | Security Hats & Teams | 19 |
 | Strength & Conditioning | 19 |
+| Mathematics | 18 |
 | Robotics & Control | 18 |
 | English for Academic Purposes | 17 |
-| Mathematics | 17 |
 | Tech Leadership & CTO | 17 |
 | English Exercises & Practice | 16 |
 | Keyboard Switches & Parts | 16 |
@@ -542,7 +542,7 @@ node -e 'const B=new Function(require("fs").readFileSync("all.js","utf8")+";retu
 
 Download `chromium-bookmarks.html`, then in Chromium/Chrome press
 <kbd>Ctrl/⌘ Shift</kbd>+<kbd>O</kbd> → *Import and export* → *Import bookmarks*,
-and select the file. You get all 3,586 links in 24 grouped folders.
+and select the file. You get all 3,587 links in 24 grouped folders.
 
 ### As a browsable page
 
