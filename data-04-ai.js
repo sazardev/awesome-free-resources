@@ -74,6 +74,7 @@ const BOOKMARKS_04 = [
   { c: "AI / ML", t: "PyTorch tutorials", u: "https://docs.pytorch.org/tutorials/", d: "The main PyTorch learning path. Start with the 60-minute basics.", g: ["ai", "ml", "pytorch", "tutorial"] },
   { c: "AI / ML", t: "Google PAIR — People + AI Research", u: "https://pair.withgoogle.com/", d: "Human-centered AI design, explainers and toolkits. Great for product AI.", g: ["ai", "ux", "product"] },
   { c: "AI / ML", t: "Kagi / independent AI search", u: "https://blog.kagi.com/", d: "Kagi's blog posts on building a search engine with LLM reranking.", g: ["ai", "search", "blog"] },
+  { c: "AI / ML", t: "Akii: SEO & AI Search Optimizer", u: "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer", d: "MIT-licensed Claude Code plugin for checking website crawlability, page structure and schema. Running it requires separate Claude Code access, which may have its own costs.", g: ["ai", "tooling", "open-source"] },
   { c: "AI / ML", t: "Aider — AI pair programming in terminal", u: "https://aider.chat/", d: "Open-source AI coding assistant you run yourself. Great for experiments.", g: ["ai", "tooling", "coding"] },
   { c: "AI / ML", t: "Prompt Engineering Guide (DAIR.AI)", u: "https://www.promptingguide.ai/", d: "A free, well-organized guide to prompting techniques and papers.", g: ["ai", "prompting", "reference"] },
   { c: "AI / ML", t: "Gemma / open models on HF", u: "https://huggingface.co/google", d: "Google's open models, plus strong fine-tuned variants from the community.", g: ["ai", "open-weights", "llm"] }
