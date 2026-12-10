@@ -34,6 +34,7 @@ const BOOKMARKS_15 = [
   { c: "Omarchy", t: "Quickshell", u: "https://quickshell.outfoxxed.me/", d: "The desktop shell toolkit Omarchy's bar and menus are built with. QML-based.", g: ["omarchy", "qml", "docs"] },
 
   // ================================================================ Linux & Unix
+  { c: "Linux & Unix", t: "Free Linux Training", u: "https://www.freelinuxtraining.com/curriculum.html", d: "Free, self-paced Linux system administration course with 102 lessons, quizzes, and hands-on virtual machine exercises.", g: ["linux", "free", "beginner"] },
   { c: "Linux & Unix", t: "The Linux Kernel documentation", u: "https://www.kernel.org/doc/html/latest/", d: "The authoritative kernel docs. Huge, deep and free. The core reference.", g: ["linux", "docs", "must-know", "must-read"] },
   { c: "Linux & Unix", t: "Linux kernel source (git)", u: "https://github.com/torvalds/linux", d: "The kernel source. Read subsystems to understand how Linux really works.", g: ["linux", "code", "must-read-code"] },
   { c: "Linux & Unix", t: "The Linux Foundation", u: "https://www.linuxfoundation.org/", d: "Free resources, training and documentation from the Linux Foundation.", g: ["linux", "community", "free"] },

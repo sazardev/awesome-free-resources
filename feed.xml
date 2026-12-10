@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Awesome Free Resources</title>
-  <subtitle>3586 free and open-source resources across 109 categories</subtitle>
+  <subtitle>3587 free and open-source resources across 109 categories</subtitle>
   <link href="https://sazardev.github.io/awesome-free-resources/"/>
   <link rel="self" href="https://sazardev.github.io/awesome-free-resources/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sazardev.github.io/awesome-free-resources/"/>
   <id>https://sazardev.github.io/awesome-free-resources/</id>
-  <updated>2026-09-27T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <generator>seo.mjs</generator>
   <entry>
     <title>AI / ML</title>
@@ -391,7 +391,7 @@
     <link href="https://sazardev.github.io/awesome-free-resources/#cat-linux-unix"/>
     <id>https://sazardev.github.io/awesome-free-resources/#cat-linux-unix</id>
     <category term="Linux &amp; Unix"/>
-    <summary type="text">95 free resources. Tags: advanced, audio, books, bsd, build, c, cli, code.</summary>
+    <summary type="text">96 free resources. Tags: advanced, audio, beginner, books, bsd, build, c, cli.</summary>
   </entry>
   <entry>
     <title>Low-Level Systems</title>
