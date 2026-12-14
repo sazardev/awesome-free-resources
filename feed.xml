@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Awesome Free Resources</title>
-  <subtitle>3586 free and open-source resources across 109 categories</subtitle>
+  <subtitle>3587 free and open-source resources across 109 categories</subtitle>
   <link href="https://sazardev.github.io/awesome-free-resources/"/>
   <link rel="self" href="https://sazardev.github.io/awesome-free-resources/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sazardev.github.io/awesome-free-resources/"/>
   <id>https://sazardev.github.io/awesome-free-resources/</id>
-  <updated>2026-09-27T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <generator>seo.mjs</generator>
   <entry>
     <title>AI / ML</title>
@@ -328,7 +328,7 @@
     <link href="https://sazardev.github.io/awesome-free-resources/#cat-hardware-making"/>
     <id>https://sazardev.github.io/awesome-free-resources/#cat-hardware-making</id>
     <category term="Hardware &amp; Making"/>
-    <summary type="text">30 free resources. Tags: 3d-printing, cad, community, design, devices, docs, electronics, embedded.</summary>
+    <summary type="text">31 free resources. Tags: 3d-printing, cad, community, design, devices, docs, electronics, embedded.</summary>
   </entry>
   <entry>
     <title>Health</title>
