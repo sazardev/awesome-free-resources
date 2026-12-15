@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Awesome Free Resources</title>
-  <subtitle>3586 free and open-source resources across 109 categories</subtitle>
+  <subtitle>3587 free and open-source resources across 109 categories</subtitle>
   <link href="https://sazardev.github.io/awesome-free-resources/"/>
   <link rel="self" href="https://sazardev.github.io/awesome-free-resources/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sazardev.github.io/awesome-free-resources/"/>
   <id>https://sazardev.github.io/awesome-free-resources/</id>
-  <updated>2026-09-27T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <generator>seo.mjs</generator>
   <entry>
     <title>AI / ML</title>
@@ -62,7 +62,7 @@
     <link href="https://sazardev.github.io/awesome-free-resources/#cat-astronomy"/>
     <id>https://sazardev.github.io/awesome-free-resources/#cat-astronomy</id>
     <category term="Astronomy"/>
-    <summary type="text">29 free resources. Tags: astronomy, blog, career, community, cosmology, data, explainer, free.</summary>
+    <summary type="text">30 free resources. Tags: astronomy, blog, career, community, cosmology, data, education, explainer.</summary>
   </entry>
   <entry>
     <title>Big tech blogs</title>

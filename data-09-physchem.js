@@ -112,6 +112,7 @@ const BOOKMARKS_09 = [
   // ---------------------------------------------------------------- Astronomy & Cosmology
   { c: "Astronomy", t: "NASA", u: "https://www.nasa.gov/", d: "Missions, images, discoveries. Everything free and public domain-ish.", g: ["astronomy", "space", "must-know"] },
   { c: "Astronomy", t: "AstroBites", u: "https://astrobites.org/", d: "Free graduate-student-written astronomy articles for everyone. Beautifully clear.", g: ["astronomy", "explainer", "must-read"] },
+  { c: "Astronomy", t: "Space Atlas — Earth Seasons two-model worksheet", u: "https://spaceatlasedu.org/assets/handouts/earth-seasons-two-models.pdf", d: "Free two-page worksheet and adult guide for grades 5–8 comparing axial tilt with an Earth–Sun distance explanation. Printable for offline use.", g: ["astronomy", "education", "free", "worksheet"] },
   { c: "Astronomy", t: "NASA Webb Space Telescope", u: "https://webbtelescope.org/", d: "Images and data from JWST, plus excellent explainers. Free.", g: ["astronomy", "space", "images"] },
   { c: "Astronomy", t: "ESA/Webb", u: "https://esawebb.org/", d: "The ESA side of JWST. Full image archive and science explainers.", g: ["astronomy", "space", "images"] },
   { c: "Astronomy", t: "Hubble Space Telescope", u: "https://hubblesite.org/", d: "The Hubble site's public pages: images, science, history. Free.", g: ["astronomy", "space", "images"] },
