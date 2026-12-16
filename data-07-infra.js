@@ -171,5 +171,6 @@ const BOOKMARKS_07 = [
   { c: "Tools & productivity", t: "Emacs Doom / Spacemacs", u: "https://www.spacemacs.org/", d: "A modern, reproducible Emacs config. A taste of heavy customization.", g: ["tooling", "editor"] },
   { c: "Tools & productivity", t: "Vim Adventures", u: "https://vim-adventures.com/", d: "Learn vim motions as a game. The fastest way to get fluent.", g: ["tooling", "editor", "fun"] },
   { c: "Tools & productivity", t: "Excalidraw + Figlet + lolcat", u: "https://github.com/jaseg/lolcat", d: "A tiny delightful command that colorizes terminal output. Fun.", g: ["tooling", "fun"] },
-  { c: "Tools & productivity", t: "pre-commit / lefthook / husky", u: "https://github.com/evilmartians/lefthook", d: "Fast git hook runners in Go and Node. Keep your commits clean.", g: ["tooling", "quality", "git"] }
+  { c: "Tools & productivity", t: "pre-commit / lefthook / husky", u: "https://github.com/evilmartians/lefthook", d: "Fast git hook runners in Go and Node. Keep your commits clean.", g: ["tooling", "quality", "git"] },
+  { c: "Tools & productivity", t: "Developer Toolkit A–Z", u: "https://github.com/uniqueopensource/developerfieldbook", d: "Free-to-read guide to comparing developer tools and choosing role-based starting points for programming, data, testing, and deployment.", g: ["tooling", "reference", "free"] }
 ];
