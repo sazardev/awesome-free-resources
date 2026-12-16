@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Awesome Free Resources</title>
-  <subtitle>3586 free and open-source resources across 109 categories</subtitle>
+  <subtitle>3587 free and open-source resources across 109 categories</subtitle>
   <link href="https://sazardev.github.io/awesome-free-resources/"/>
   <link rel="self" href="https://sazardev.github.io/awesome-free-resources/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sazardev.github.io/awesome-free-resources/"/>
@@ -748,7 +748,7 @@
     <link href="https://sazardev.github.io/awesome-free-resources/#cat-tools-productivity"/>
     <id>https://sazardev.github.io/awesome-free-resources/#cat-tools-productivity</id>
     <category term="Tools &amp; productivity"/>
-    <summary type="text">27 free resources. Tags: book, cli, design, diagrams, docs, dx, editor, free.</summary>
+    <summary type="text">28 free resources. Tags: book, cli, design, diagrams, docs, dx, editor, free.</summary>
   </entry>
   <entry>
     <title>Topic blogs</title>
