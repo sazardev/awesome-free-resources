@@ -1,6 +1,7 @@
 // Part 16: language & framework documentation, technical writing, influential blogs
 const BOOKMARKS_16 = [
   // ================================================================ Language docs
+  { c: "Language docs", t: "Preserve Large Numbers and Identifiers in JSON (BestJSON)", u: "https://bestjson.com/learn/json-large-numbers", d: "Free guide to JavaScript safe-integer limits, numeric tokens and string identifiers in JSON.", g: ["javascript", "reference", "free"] },
   { c: "Language docs", t: "MDN — JavaScript reference", u: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", d: "The best JavaScript documentation on the web. Authoritative and complete.", g: ["javascript", "docs", "must-use", "must-read"] },
   { c: "Language docs", t: "Node.js documentation (free)", u: "https://nodejs.org/docs/latest/api/", d: "The official free Node.js API docs. Comprehensive and clear.", g: ["node", "docs", "free", "must-use"] },
   { c: "Language docs", t: "ECMAScript specification (living)", u: "https://tc39.es/ecma262/", d: "The free, living JavaScript standard. The ultimate authority.", g: ["javascript", "spec", "must-read"] },
