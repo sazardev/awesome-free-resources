@@ -60,6 +60,7 @@ const BOOKMARKS_10 = [
   { c: "Medicine", t: "EMA — European Medicines Agency", u: "https://www.ema.europa.eu/en", d: "European drug regulation and safety. Free.", g: ["medicine", "regulation"] },
   { c: "Medicine", t: "NICE guidelines", u: "https://www.nice.org.uk/guidance", d: "Free UK clinical guidelines. Rigorous, evidence-graded, very usable.", g: ["medicine", "evidence", "must-read", "free"] },
   { c: "Medicine", t: "USPSTF recommendations", u: "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics", d: "Free US preventive-care screening recommendations. Highly useful and clear.", g: ["medicine", "prevention", "free"] },
+  { c: "Medicine", t: "Health Vietnam — open clinical tools & quizzes", u: "https://github.com/healthvietnam/healthvietnam.com", d: "60 free browser-private clinical calculators, 52 evidence-based health quizzes, and an open multilingual medical and nutrition directory (CC-BY-4.0).", g: ["medicine", "reference", "open-source", "free"] },
 
   // ---------------------------------------------------------------- Physiotherapy
   { c: "Physiotherapy", t: "Physiopedia", u: "https://www.physio-pedia.com/", d: "The best free physiotherapy resource. Thousands of peer-reviewed pages on conditions and tests.", g: ["physiotherapy", "must-use", "must-know", "free"] },
