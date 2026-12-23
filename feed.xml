@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Awesome Free Resources</title>
-  <subtitle>3586 free and open-source resources across 109 categories</subtitle>
+  <subtitle>3587 free and open-source resources across 109 categories</subtitle>
   <link href="https://sazardev.github.io/awesome-free-resources/"/>
   <link rel="self" href="https://sazardev.github.io/awesome-free-resources/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sazardev.github.io/awesome-free-resources/"/>
@@ -412,7 +412,7 @@
     <link href="https://sazardev.github.io/awesome-free-resources/#cat-medicine"/>
     <id>https://sazardev.github.io/awesome-free-resources/#cat-medicine</id>
     <category term="Medicine"/>
-    <summary type="text">49 free resources. Tags: anaesthesia, anatomy, archive, cases, clinical, courses, data, docs.</summary>
+    <summary type="text">50 free resources. Tags: anaesthesia, anatomy, archive, cases, clinical, courses, data, docs.</summary>
   </entry>
   <entry>
     <title>Mobile &amp; Android Hacking</title>
